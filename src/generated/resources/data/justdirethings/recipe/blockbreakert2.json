@@ -3,18 +3,10 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "d": {
-      "item": "minecraft:ender_eye"
-    },
-    "f": {
-      "item": "justdirethings:celestigem"
-    },
-    "o": {
-      "item": "justdirethings:blockbreakert1"
-    },
-    "r": {
-      "item": "minecraft:redstone"
-    }
+    "d": "minecraft:ender_eye",
+    "f": "justdirethings:celestigem",
+    "o": "justdirethings:blockbreakert1",
+    "r": "minecraft:redstone"
   },
   "pattern": [
     "fdf",
@@ -22,7 +14,6 @@
     "frf"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:blockbreakert2"
   }
 }

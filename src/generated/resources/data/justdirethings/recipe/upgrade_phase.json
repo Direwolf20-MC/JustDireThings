@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "a": {
-      "item": "minecraft:shulker_shell"
-    },
-    "b": {
-      "item": "justdirethings:upgrade_blank"
-    },
-    "e": {
-      "item": "minecraft:phantom_membrane"
-    },
-    "f": {
-      "item": "minecraft:dragon_breath"
-    }
+    "a": "minecraft:shulker_shell",
+    "b": "justdirethings:upgrade_blank",
+    "e": "minecraft:phantom_membrane",
+    "f": "minecraft:dragon_breath"
   },
   "pattern": [
     "aea",
@@ -21,7 +13,6 @@
     "aea"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:upgrade_phase"
   }
 }

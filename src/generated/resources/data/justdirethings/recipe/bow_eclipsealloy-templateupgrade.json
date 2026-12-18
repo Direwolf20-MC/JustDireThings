@@ -1,16 +1,9 @@
 {
   "type": "minecraft:smithing_transform",
-  "addition": {
-    "item": "justdirethings:eclipsealloy_ingot"
-  },
-  "base": {
-    "item": "justdirethings:bow_celestigem"
-  },
+  "addition": "justdirethings:eclipsealloy_ingot",
+  "base": "justdirethings:bow_celestigem",
   "result": {
-    "count": 1,
     "id": "justdirethings:bow_eclipsealloy"
   },
-  "template": {
-    "item": "justdirethings:template_eclipsealloy"
-  }
+  "template": "justdirethings:template_eclipsealloy"
 }

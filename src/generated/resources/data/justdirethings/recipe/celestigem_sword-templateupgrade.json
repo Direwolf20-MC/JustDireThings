@@ -1,16 +1,9 @@
 {
   "type": "minecraft:smithing_transform",
-  "addition": {
-    "item": "justdirethings:celestigem"
-  },
-  "base": {
-    "item": "justdirethings:blazegold_sword"
-  },
+  "addition": "justdirethings:celestigem",
+  "base": "justdirethings:blazegold_sword",
   "result": {
-    "count": 1,
     "id": "justdirethings:celestigem_sword"
   },
-  "template": {
-    "item": "justdirethings:template_celestigem"
-  }
+  "template": "justdirethings:template_celestigem"
 }

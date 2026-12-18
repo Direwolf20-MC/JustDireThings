@@ -3,9 +3,7 @@
   "category": "misc",
   "group": "justdirethings",
   "ingredients": [
-    {
-      "item": "justdirethings:celestigem_block"
-    }
+    "justdirethings:celestigem_block"
   ],
   "result": {
     "count": 9,

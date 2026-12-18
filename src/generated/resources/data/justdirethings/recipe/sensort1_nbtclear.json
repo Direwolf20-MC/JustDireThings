@@ -3,12 +3,9 @@
   "category": "misc",
   "group": "justdirethings",
   "ingredients": [
-    {
-      "item": "justdirethings:sensort1"
-    }
+    "justdirethings:sensort1"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:sensort1"
   }
 }

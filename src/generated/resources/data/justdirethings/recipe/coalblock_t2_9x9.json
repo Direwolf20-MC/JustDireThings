@@ -3,9 +3,7 @@
   "category": "misc",
   "group": "justdirethings",
   "ingredients": [
-    {
-      "item": "justdirethings:coalblock_t2"
-    }
+    "justdirethings:coalblock_t2"
   ],
   "result": {
     "count": 9,

@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_jumpboost"
-  },
-  "base": {
-    "item": "justdirethings:ferricore_boots"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_jumpboost",
+  "base": "justdirethings:ferricore_boots"
 }

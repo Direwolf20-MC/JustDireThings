@@ -3,18 +3,10 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "d": {
-      "item": "justdirethings:time_crystal"
-    },
-    "f": {
-      "item": "justdirethings:eclipsealloy_ingot"
-    },
-    "o": {
-      "item": "justdirethings:time_crystal_block"
-    },
-    "r": {
-      "item": "justdirethings:time_fluid_bucket"
-    }
+    "d": "justdirethings:time_crystal",
+    "f": "justdirethings:eclipsealloy_ingot",
+    "o": "justdirethings:time_crystal_block",
+    "r": "justdirethings:time_fluid_bucket"
   },
   "pattern": [
     "fdf",
@@ -22,7 +14,6 @@
     "frf"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:paradoxmachine"
   }
 }

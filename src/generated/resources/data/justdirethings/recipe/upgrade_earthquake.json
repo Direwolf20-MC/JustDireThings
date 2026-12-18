@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "a": {
-      "item": "minecraft:soul_sand"
-    },
-    "b": {
-      "item": "justdirethings:upgrade_blank"
-    },
-    "e": {
-      "item": "minecraft:fermented_spider_eye"
-    },
-    "f": {
-      "item": "minecraft:sticky_piston"
-    }
+    "a": "minecraft:soul_sand",
+    "b": "justdirethings:upgrade_blank",
+    "e": "minecraft:fermented_spider_eye",
+    "f": "minecraft:sticky_piston"
   },
   "pattern": [
     "aea",
@@ -21,7 +13,6 @@
     "aea"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:upgrade_earthquake"
   }
 }

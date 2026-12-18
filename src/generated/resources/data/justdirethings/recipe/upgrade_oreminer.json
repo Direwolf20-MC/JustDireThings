@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "justdirethings:upgrade_blank"
-    },
-    "f": {
-      "item": "minecraft:iron_pickaxe"
-    }
+    "b": "justdirethings:upgrade_blank",
+    "f": "minecraft:iron_pickaxe"
   },
   "pattern": [
     "   ",
@@ -15,7 +11,6 @@
     "   "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:upgrade_oreminer"
   }
 }

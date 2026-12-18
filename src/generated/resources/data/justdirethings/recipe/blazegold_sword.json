@@ -3,12 +3,8 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "f": {
-      "item": "justdirethings:blazegold_ingot"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "f": "justdirethings:blazegold_ingot",
+    "s": "minecraft:stick"
   },
   "pattern": [
     " f ",
@@ -16,7 +12,6 @@
     " s "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:blazegold_sword"
   }
 }

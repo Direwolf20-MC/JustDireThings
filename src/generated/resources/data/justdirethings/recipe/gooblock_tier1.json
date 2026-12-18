@@ -3,18 +3,10 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "c": {
-      "item": "minecraft:clay_ball"
-    },
-    "d": {
-      "item": "minecraft:dirt"
-    },
-    "f": {
-      "item": "minecraft:rotten_flesh"
-    },
-    "s": {
-      "item": "minecraft:sugar"
-    }
+    "c": "minecraft:clay_ball",
+    "d": "minecraft:dirt",
+    "f": "minecraft:rotten_flesh",
+    "s": "minecraft:sugar"
   },
   "pattern": [
     "csc",
@@ -22,7 +14,6 @@
     "csc"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:gooblock_tier1"
   }
 }

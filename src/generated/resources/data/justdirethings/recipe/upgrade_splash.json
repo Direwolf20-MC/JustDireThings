@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "justdirethings:upgrade_blank"
-    },
-    "g": {
-      "item": "minecraft:glass_bottle"
-    },
-    "p": {
-      "item": "minecraft:gunpowder"
-    }
+    "b": "justdirethings:upgrade_blank",
+    "g": "minecraft:glass_bottle",
+    "p": "minecraft:gunpowder"
   },
   "pattern": [
     "p p",
@@ -18,7 +12,6 @@
     "p p"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:upgrade_splash"
   }
 }

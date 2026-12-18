@@ -3,12 +3,8 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "c": {
-      "item": "minecraft:coal"
-    },
-    "i": {
-      "item": "justdirethings:ferricore_ingot"
-    }
+    "c": "minecraft:coal",
+    "i": "justdirethings:ferricore_ingot"
   },
   "pattern": [
     " i ",
@@ -16,7 +12,6 @@
     " i "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:fuel_canister"
   }
 }

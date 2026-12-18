@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_cauterizewounds"
-  },
-  "base": {
-    "item": "justdirethings:celestigem_sword"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_cauterizewounds",
+  "base": "justdirethings:celestigem_sword"
 }

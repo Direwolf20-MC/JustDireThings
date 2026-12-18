@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_lawnmower"
-  },
-  "base": {
-    "item": "justdirethings:ferricore_shovel"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_lawnmower",
+  "base": "justdirethings:ferricore_shovel"
 }

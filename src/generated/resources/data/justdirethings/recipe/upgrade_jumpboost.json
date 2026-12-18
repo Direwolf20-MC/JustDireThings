@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "justdirethings:upgrade_blank"
-    },
-    "f": {
-      "item": "minecraft:piston"
-    }
+    "b": "justdirethings:upgrade_blank",
+    "f": "minecraft:piston"
   },
   "pattern": [
     "   ",
@@ -15,7 +11,6 @@
     "   "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:upgrade_jumpboost"
   }
 }

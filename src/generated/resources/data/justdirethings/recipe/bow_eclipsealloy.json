@@ -3,12 +3,8 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "f": {
-      "item": "justdirethings:eclipsealloy_ingot"
-    },
-    "s": {
-      "item": "minecraft:string"
-    }
+    "f": "justdirethings:eclipsealloy_ingot",
+    "s": "minecraft:string"
   },
   "pattern": [
     "sf ",
@@ -16,7 +12,6 @@
     "sf "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:bow_eclipsealloy"
   }
 }

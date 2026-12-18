@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "a": {
-      "item": "minecraft:phantom_membrane"
-    },
-    "b": {
-      "item": "justdirethings:upgrade_blank"
-    },
-    "e": {
-      "item": "minecraft:end_crystal"
-    },
-    "f": {
-      "item": "minecraft:feather"
-    }
+    "a": "minecraft:phantom_membrane",
+    "b": "justdirethings:upgrade_blank",
+    "e": "minecraft:end_crystal",
+    "f": "minecraft:feather"
   },
   "pattern": [
     "aea",
@@ -21,7 +13,6 @@
     "aea"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:upgrade_flight"
   }
 }

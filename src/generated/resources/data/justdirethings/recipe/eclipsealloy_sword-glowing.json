@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_glowing"
-  },
-  "base": {
-    "item": "justdirethings:eclipsealloy_sword"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_glowing",
+  "base": "justdirethings:eclipsealloy_sword"
 }

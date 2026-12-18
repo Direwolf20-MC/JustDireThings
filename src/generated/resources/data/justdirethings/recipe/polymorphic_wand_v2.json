@@ -3,15 +3,9 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "b": {
-      "item": "justdirethings:eclipsealloy_ingot"
-    },
-    "i": {
-      "item": "justdirethings:celestigem"
-    },
-    "r": {
-      "item": "justdirethings:polymorphic_wand"
-    }
+    "b": "justdirethings:eclipsealloy_ingot",
+    "i": "justdirethings:celestigem",
+    "r": "justdirethings:polymorphic_wand"
   },
   "pattern": [
     "  b",
@@ -19,7 +13,6 @@
     "i  "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:polymorphic_wand_v2"
   }
 }

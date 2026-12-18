@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "justdirethings:upgrade_blank"
-    },
-    "e": {
-      "item": "minecraft:leather"
-    },
-    "f": {
-      "tag": "minecraft:wool"
-    }
+    "b": "justdirethings:upgrade_blank",
+    "e": "minecraft:leather",
+    "f": "#minecraft:wool"
   },
   "pattern": [
     " e ",
@@ -18,7 +12,6 @@
     " e "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:upgrade_negatefalldamage"
   }
 }

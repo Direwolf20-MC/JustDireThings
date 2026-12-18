@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_hammer"
-  },
-  "base": {
-    "item": "justdirethings:celestigem_shovel"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_hammer",
+  "base": "justdirethings:celestigem_shovel"
 }

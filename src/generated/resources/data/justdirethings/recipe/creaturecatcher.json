@@ -3,12 +3,8 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "b": {
-      "item": "justdirethings:blazegold_ingot"
-    },
-    "e": {
-      "item": "minecraft:ender_pearl"
-    }
+    "b": "justdirethings:blazegold_ingot",
+    "e": "minecraft:ender_pearl"
   },
   "pattern": [
     " b ",
@@ -16,7 +12,6 @@
     " b "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:creaturecatcher"
   }
 }

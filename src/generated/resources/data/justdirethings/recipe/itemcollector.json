@@ -3,18 +3,10 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "d": {
-      "item": "minecraft:diamond"
-    },
-    "e": {
-      "item": "minecraft:ender_pearl"
-    },
-    "f": {
-      "item": "justdirethings:ferricore_ingot"
-    },
-    "h": {
-      "item": "minecraft:hopper"
-    }
+    "d": "minecraft:diamond",
+    "e": "minecraft:ender_pearl",
+    "f": "justdirethings:ferricore_ingot",
+    "h": "minecraft:hopper"
   },
   "pattern": [
     " d ",
@@ -22,7 +14,6 @@
     "fff"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:itemcollector"
   }
 }

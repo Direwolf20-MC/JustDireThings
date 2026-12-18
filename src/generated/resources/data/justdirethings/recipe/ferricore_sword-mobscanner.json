@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_mobscanner"
-  },
-  "base": {
-    "item": "justdirethings:ferricore_sword"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_mobscanner",
+  "base": "justdirethings:ferricore_sword"
 }

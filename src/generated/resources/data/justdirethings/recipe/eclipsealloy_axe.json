@@ -3,12 +3,8 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "f": {
-      "item": "justdirethings:eclipsealloy_ingot"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "f": "justdirethings:eclipsealloy_ingot",
+    "s": "minecraft:stick"
   },
   "pattern": [
     "ff ",
@@ -16,7 +12,6 @@
     " s "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:eclipsealloy_axe"
   }
 }

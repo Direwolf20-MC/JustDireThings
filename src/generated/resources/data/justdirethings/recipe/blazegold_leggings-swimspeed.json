@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_swimspeed"
-  },
-  "base": {
-    "item": "justdirethings:blazegold_leggings"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_swimspeed",
+  "base": "justdirethings:blazegold_leggings"
 }

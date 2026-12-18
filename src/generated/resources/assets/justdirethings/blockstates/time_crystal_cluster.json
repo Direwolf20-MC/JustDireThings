@@ -1,53 +1,27 @@
 {
   "variants": {
-    "facing=down,waterlogged=false": {
+    "facing=down": {
       "model": "justdirethings:block/time_crystal_cluster",
       "x": 180
     },
-    "facing=down,waterlogged=true": {
-      "model": "justdirethings:block/time_crystal_cluster",
-      "x": 180
-    },
-    "facing=east,waterlogged=false": {
+    "facing=east": {
       "model": "justdirethings:block/time_crystal_cluster",
       "x": 90,
       "y": 90
     },
-    "facing=east,waterlogged=true": {
-      "model": "justdirethings:block/time_crystal_cluster",
-      "x": 90,
-      "y": 90
-    },
-    "facing=north,waterlogged=false": {
+    "facing=north": {
       "model": "justdirethings:block/time_crystal_cluster",
       "x": 90
     },
-    "facing=north,waterlogged=true": {
-      "model": "justdirethings:block/time_crystal_cluster",
-      "x": 90
-    },
-    "facing=south,waterlogged=false": {
+    "facing=south": {
       "model": "justdirethings:block/time_crystal_cluster",
       "x": 90,
       "y": 180
     },
-    "facing=south,waterlogged=true": {
-      "model": "justdirethings:block/time_crystal_cluster",
-      "x": 90,
-      "y": 180
-    },
-    "facing=up,waterlogged=false": {
+    "facing=up": {
       "model": "justdirethings:block/time_crystal_cluster"
     },
-    "facing=up,waterlogged=true": {
-      "model": "justdirethings:block/time_crystal_cluster"
-    },
-    "facing=west,waterlogged=false": {
-      "model": "justdirethings:block/time_crystal_cluster",
-      "x": 90,
-      "y": 270
-    },
-    "facing=west,waterlogged=true": {
+    "facing=west": {
       "model": "justdirethings:block/time_crystal_cluster",
       "x": 90,
       "y": 270

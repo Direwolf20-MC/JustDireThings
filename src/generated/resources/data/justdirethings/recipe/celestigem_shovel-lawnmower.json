@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_lawnmower"
-  },
-  "base": {
-    "item": "justdirethings:celestigem_shovel"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_lawnmower",
+  "base": "justdirethings:celestigem_shovel"
 }

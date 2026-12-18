@@ -3,12 +3,9 @@
   "category": "misc",
   "group": "justdirethings",
   "ingredients": [
-    {
-      "item": "justdirethings:fluidcollectort1"
-    }
+    "justdirethings:fluidcollectort1"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:fluidcollectort1"
   }
 }

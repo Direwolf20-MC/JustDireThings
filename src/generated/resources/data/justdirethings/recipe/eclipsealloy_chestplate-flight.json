@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_flight"
-  },
-  "base": {
-    "item": "justdirethings:eclipsealloy_chestplate"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_flight",
+  "base": "justdirethings:eclipsealloy_chestplate"
 }

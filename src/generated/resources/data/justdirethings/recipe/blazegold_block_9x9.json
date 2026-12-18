@@ -3,9 +3,7 @@
   "category": "misc",
   "group": "justdirethings",
   "ingredients": [
-    {
-      "item": "justdirethings:blazegold_block"
-    }
+    "justdirethings:blazegold_block"
   ],
   "result": {
     "count": 9,

@@ -3,21 +3,11 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "d": {
-      "item": "minecraft:redstone"
-    },
-    "f": {
-      "item": "justdirethings:ferricore_ingot"
-    },
-    "l": {
-      "item": "minecraft:lapis_lazuli"
-    },
-    "o": {
-      "item": "minecraft:dropper"
-    },
-    "r": {
-      "item": "minecraft:redstone"
-    }
+    "d": "minecraft:redstone",
+    "f": "justdirethings:ferricore_ingot",
+    "l": "minecraft:lapis_lazuli",
+    "o": "minecraft:dropper",
+    "r": "minecraft:redstone"
   },
   "pattern": [
     "fdf",
@@ -25,7 +15,6 @@
     "frf"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:droppert1"
   }
 }

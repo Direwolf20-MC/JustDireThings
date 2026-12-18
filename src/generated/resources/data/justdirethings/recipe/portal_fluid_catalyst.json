@@ -3,12 +3,8 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "c": {
-      "item": "minecraft:chorus_fruit"
-    },
-    "l": {
-      "item": "minecraft:lapis_lazuli"
-    }
+    "c": "minecraft:chorus_fruit",
+    "l": "minecraft:lapis_lazuli"
   },
   "pattern": [
     " c ",
@@ -16,7 +12,6 @@
     " c "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:portal_fluid_catalyst"
   }
 }

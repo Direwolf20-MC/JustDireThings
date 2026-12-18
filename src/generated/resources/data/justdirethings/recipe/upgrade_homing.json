@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "justdirethings:upgrade_blank"
-    },
-    "g": {
-      "item": "minecraft:target"
-    },
-    "p": {
-      "item": "minecraft:ender_eye"
-    }
+    "b": "justdirethings:upgrade_blank",
+    "g": "minecraft:target",
+    "p": "minecraft:ender_eye"
   },
   "pattern": [
     "p p",
@@ -18,7 +12,6 @@
     "p p"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:upgrade_homing"
   }
 }

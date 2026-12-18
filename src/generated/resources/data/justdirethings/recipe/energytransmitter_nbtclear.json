@@ -3,12 +3,9 @@
   "category": "misc",
   "group": "justdirethings",
   "ingredients": [
-    {
-      "item": "justdirethings:energytransmitter"
-    }
+    "justdirethings:energytransmitter"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:energytransmitter"
   }
 }

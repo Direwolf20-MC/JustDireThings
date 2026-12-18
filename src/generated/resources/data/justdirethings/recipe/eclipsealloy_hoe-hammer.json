@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_hammer"
-  },
-  "base": {
-    "item": "justdirethings:eclipsealloy_hoe"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_hammer",
+  "base": "justdirethings:eclipsealloy_hoe"
 }

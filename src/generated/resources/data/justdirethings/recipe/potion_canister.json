@@ -3,12 +3,8 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "g": {
-      "item": "minecraft:glass_bottle"
-    },
-    "i": {
-      "item": "justdirethings:ferricore_ingot"
-    }
+    "g": "minecraft:glass_bottle",
+    "i": "justdirethings:ferricore_ingot"
   },
   "pattern": [
     " i ",
@@ -16,7 +12,6 @@
     " i "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:potion_canister"
   }
 }

@@ -3,18 +3,10 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "b": {
-      "item": "justdirethings:blazegold_ingot"
-    },
-    "c": {
-      "item": "justdirethings:celestigem"
-    },
-    "e": {
-      "item": "justdirethings:portal_fluid_catalyst"
-    },
-    "f": {
-      "item": "justdirethings:fluid_canister"
-    }
+    "b": "justdirethings:blazegold_ingot",
+    "c": "justdirethings:celestigem",
+    "e": "justdirethings:portal_fluid_catalyst",
+    "f": "justdirethings:fluid_canister"
   },
   "pattern": [
     " bc",
@@ -22,7 +14,6 @@
     "bf "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:portalgun_v2"
   }
 }

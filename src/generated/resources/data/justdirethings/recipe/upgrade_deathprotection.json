@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "justdirethings:upgrade_blank"
-    },
-    "e": {
-      "item": "minecraft:emerald"
-    },
-    "f": {
-      "item": "minecraft:totem_of_undying"
-    },
-    "t": {
-      "item": "justdirethings:time_crystal"
-    }
+    "b": "justdirethings:upgrade_blank",
+    "e": "minecraft:emerald",
+    "f": "minecraft:totem_of_undying",
+    "t": "justdirethings:time_crystal"
   },
   "pattern": [
     "tet",
@@ -21,7 +13,6 @@
     "tet"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:upgrade_deathprotection"
   }
 }

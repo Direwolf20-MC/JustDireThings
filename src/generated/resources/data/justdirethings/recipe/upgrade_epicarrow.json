@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "justdirethings:upgrade_blank"
-    },
-    "g": {
-      "item": "minecraft:phantom_membrane"
-    },
-    "p": {
-      "item": "minecraft:ender_eye"
-    },
-    "s": {
-      "item": "minecraft:nether_star"
-    }
+    "b": "justdirethings:upgrade_blank",
+    "g": "minecraft:phantom_membrane",
+    "p": "minecraft:ender_eye",
+    "s": "minecraft:nether_star"
   },
   "pattern": [
     "psp",
@@ -21,7 +13,6 @@
     "psp"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:upgrade_epicarrow"
   }
 }

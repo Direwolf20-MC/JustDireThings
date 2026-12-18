@@ -3,12 +3,8 @@
   "category": "misc",
   "group": "justdirethings",
   "ingredients": [
-    {
-      "item": "justdirethings:blazegold_ingot"
-    },
-    {
-      "item": "minecraft:nether_wart"
-    }
+    "justdirethings:blazegold_ingot",
+    "minecraft:nether_wart"
   ],
   "result": {
     "count": 4,

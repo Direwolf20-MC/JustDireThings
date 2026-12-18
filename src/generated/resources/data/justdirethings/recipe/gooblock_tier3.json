@@ -3,18 +3,10 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "b": {
-      "item": "minecraft:ender_pearl"
-    },
-    "g": {
-      "item": "justdirethings:gooblock_tier2"
-    },
-    "r": {
-      "item": "minecraft:end_stone"
-    },
-    "w": {
-      "item": "minecraft:dragon_breath"
-    }
+    "b": "minecraft:ender_pearl",
+    "g": "justdirethings:gooblock_tier2",
+    "r": "minecraft:end_stone",
+    "w": "minecraft:dragon_breath"
   },
   "pattern": [
     "brb",
@@ -22,7 +14,6 @@
     "brb"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:gooblock_tier3"
   }
 }

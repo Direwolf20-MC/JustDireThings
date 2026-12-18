@@ -3,9 +3,7 @@
   "category": "building",
   "group": "justdirethings",
   "key": {
-    "#": {
-      "item": "justdirethings:blazegold_ingot"
-    }
+    "#": "justdirethings:blazegold_ingot"
   },
   "pattern": [
     "###",
@@ -13,7 +11,6 @@
     "###"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:blazegold_block"
   }
 }

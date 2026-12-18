@@ -3,9 +3,7 @@
   "category": "building",
   "group": "justdirethings",
   "key": {
-    "#": {
-      "item": "justdirethings:celestigem"
-    }
+    "#": "justdirethings:celestigem"
   },
   "pattern": [
     "###",
@@ -13,7 +11,6 @@
     "###"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:celestigem_block"
   }
 }

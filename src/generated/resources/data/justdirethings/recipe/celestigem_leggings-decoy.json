@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_decoy"
-  },
-  "base": {
-    "item": "justdirethings:celestigem_leggings"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_decoy",
+  "base": "justdirethings:celestigem_leggings"
 }

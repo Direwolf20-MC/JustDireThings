@@ -3,9 +3,7 @@
   "category": "building",
   "group": "justdirethings",
   "key": {
-    "#": {
-      "item": "justdirethings:coal_t3"
-    }
+    "#": "justdirethings:coal_t3"
   },
   "pattern": [
     "###",
@@ -13,7 +11,6 @@
     "###"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:coalblock_t3"
   }
 }

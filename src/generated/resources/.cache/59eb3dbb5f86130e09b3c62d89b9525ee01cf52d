@@ -1,4 +1,4 @@
-// 1.21.1	2024-12-04T16:05:56.8010145	Loot Tables
+// 26.1.2	2026-08-08T11:54:26.599023	Loot Tables
 16a0ab61513717ab1cb8c1df9718722a643d9728 data/justdirethings/loot_table/blocks/blazegold_block.json
 b2953e2dcd4960e7f275bb42e4ad626219213fe1 data/justdirethings/loot_table/blocks/blockbreakert1.json
 bb65fdba3c1b14526a629aacb462661b5853008b data/justdirethings/loot_table/blocks/blockbreakert2.json
@@ -31,7 +31,7 @@ cb874e4af1de6fc9b3dd644c0b99362ef3396925 data/justdirethings/loot_table/blocks/g
 c1fe89192b5f0a424af4b3a7b044229b29be7459 data/justdirethings/loot_table/blocks/gooblock_tier2.json
 e5109ae53201a7ff0d12f080cd7ab1dd62de3901 data/justdirethings/loot_table/blocks/gooblock_tier3.json
 9beed08134af64d54a2a7f9655af8c0e776929f2 data/justdirethings/loot_table/blocks/gooblock_tier4.json
-fcef2a947be7443c277f0bc8a7ac5379f2084822 data/justdirethings/loot_table/blocks/goopatternblock.json
+2b2140772724ec8bfcff0f7260922c120a103117 data/justdirethings/loot_table/blocks/goopatternblock.json
 ec24d4e64ad8c73bb13ad3153e02193c0c4e286d data/justdirethings/loot_table/blocks/goosoil_tier1.json
 dbc0b95e979a373cff9226804660f79e55dead0b data/justdirethings/loot_table/blocks/goosoil_tier2.json
 e5dc519a36800fe39f9b40f5e1d912d9df6f7c3b data/justdirethings/loot_table/blocks/goosoil_tier3.json

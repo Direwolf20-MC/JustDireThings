@@ -1,16 +1,9 @@
 {
   "type": "minecraft:smithing_transform",
-  "addition": {
-    "item": "justdirethings:blazegold_ingot"
-  },
-  "base": {
-    "item": "justdirethings:ferricore_boots"
-  },
+  "addition": "justdirethings:blazegold_ingot",
+  "base": "justdirethings:ferricore_boots",
   "result": {
-    "count": 1,
     "id": "justdirethings:blazegold_boots"
   },
-  "template": {
-    "item": "justdirethings:template_blazegold"
-  }
+  "template": "justdirethings:template_blazegold"
 }

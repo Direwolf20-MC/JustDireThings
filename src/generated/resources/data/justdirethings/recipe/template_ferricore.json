@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "justdirethings:upgrade_blank"
-    },
-    "f": {
-      "item": "justdirethings:ferricore_ingot"
-    }
+    "b": "justdirethings:upgrade_blank",
+    "f": "justdirethings:ferricore_ingot"
   },
   "pattern": [
     "f f",
@@ -15,7 +11,6 @@
     " f "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:template_ferricore"
   }
 }

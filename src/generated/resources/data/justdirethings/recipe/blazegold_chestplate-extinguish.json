@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_extinguish"
-  },
-  "base": {
-    "item": "justdirethings:blazegold_chestplate"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_extinguish",
+  "base": "justdirethings:blazegold_chestplate"
 }

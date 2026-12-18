@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_phase"
-  },
-  "base": {
-    "item": "justdirethings:eclipsealloy_leggings"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_phase",
+  "base": "justdirethings:eclipsealloy_leggings"
 }

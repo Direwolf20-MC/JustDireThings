@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_walkspeed"
-  },
-  "base": {
-    "item": "justdirethings:ferricore_leggings"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_walkspeed",
+  "base": "justdirethings:ferricore_leggings"
 }

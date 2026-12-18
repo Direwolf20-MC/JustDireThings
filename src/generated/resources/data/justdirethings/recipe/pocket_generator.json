@@ -3,18 +3,10 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "c": {
-      "item": "minecraft:coal"
-    },
-    "f": {
-      "item": "minecraft:furnace"
-    },
-    "i": {
-      "item": "justdirethings:ferricore_ingot"
-    },
-    "r": {
-      "item": "minecraft:redstone_block"
-    }
+    "c": "minecraft:coal",
+    "f": "minecraft:furnace",
+    "i": "justdirethings:ferricore_ingot",
+    "r": "minecraft:redstone_block"
   },
   "pattern": [
     "iri",
@@ -22,7 +14,6 @@
     "iri"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:pocket_generator"
   }
 }

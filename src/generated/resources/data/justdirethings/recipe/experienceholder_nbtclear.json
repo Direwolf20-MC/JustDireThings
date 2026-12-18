@@ -3,12 +3,9 @@
   "category": "misc",
   "group": "justdirethings",
   "ingredients": [
-    {
-      "item": "justdirethings:experienceholder"
-    }
+    "justdirethings:experienceholder"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:experienceholder"
   }
 }

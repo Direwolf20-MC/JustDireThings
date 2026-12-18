@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_phase"
-  },
-  "base": {
-    "item": "justdirethings:bow_eclipsealloy"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_phase",
+  "base": "justdirethings:bow_eclipsealloy"
 }

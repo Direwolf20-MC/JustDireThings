@@ -3,15 +3,10 @@
   "category": "misc",
   "group": "justdirethings",
   "ingredients": [
-    {
-      "item": "justdirethings:upgrade_blank"
-    },
-    {
-      "item": "minecraft:elytra"
-    }
+    "justdirethings:upgrade_blank",
+    "minecraft:elytra"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:upgrade_elytra"
   }
 }

@@ -3,18 +3,10 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "b": {
-      "item": "justdirethings:blazegold_ingot"
-    },
-    "d": {
-      "item": "minecraft:diamond"
-    },
-    "e": {
-      "item": "minecraft:ender_pearl"
-    },
-    "l": {
-      "item": "minecraft:lapis_lazuli"
-    }
+    "b": "justdirethings:blazegold_ingot",
+    "d": "minecraft:diamond",
+    "e": "minecraft:ender_pearl",
+    "l": "minecraft:lapis_lazuli"
   },
   "pattern": [
     "bdb",
@@ -22,7 +14,6 @@
     "bdb"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:totem_of_death_recall"
   }
 }

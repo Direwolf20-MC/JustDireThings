@@ -3,15 +3,9 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "c": {
-      "item": "justdirethings:celestigem"
-    },
-    "e": {
-      "item": "justdirethings:eclipsealloy_ingot"
-    },
-    "w": {
-      "item": "justdirethings:voidshift_wand"
-    }
+    "c": "justdirethings:celestigem",
+    "e": "justdirethings:eclipsealloy_ingot",
+    "w": "justdirethings:voidshift_wand"
   },
   "pattern": [
     "  e",
@@ -19,7 +13,6 @@
     "c  "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:eclipsegate_wand"
   }
 }

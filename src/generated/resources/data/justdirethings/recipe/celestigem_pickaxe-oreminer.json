@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_oreminer"
-  },
-  "base": {
-    "item": "justdirethings:celestigem_pickaxe"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_oreminer",
+  "base": "justdirethings:celestigem_pickaxe"
 }

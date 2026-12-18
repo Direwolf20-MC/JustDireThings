@@ -3,18 +3,10 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "b": {
-      "item": "minecraft:sculk"
-    },
-    "g": {
-      "item": "justdirethings:gooblock_tier3"
-    },
-    "r": {
-      "item": "minecraft:sculk_shrieker"
-    },
-    "w": {
-      "item": "minecraft:echo_shard"
-    }
+    "b": "minecraft:sculk",
+    "g": "justdirethings:gooblock_tier3",
+    "r": "minecraft:sculk_shrieker",
+    "w": "minecraft:echo_shard"
   },
   "pattern": [
     "brb",
@@ -22,7 +14,6 @@
     "brb"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:gooblock_tier4"
   }
 }

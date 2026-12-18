@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_skysweeper"
-  },
-  "base": {
-    "item": "justdirethings:celestigem_paxel"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_skysweeper",
+  "base": "justdirethings:celestigem_paxel"
 }

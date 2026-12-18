@@ -1,10 +1,5 @@
 {
   "type": "justdirethings:ability",
-  "addition": {
-    "item": "justdirethings:upgrade_stupefy"
-  },
-  "base": {
-    "item": "justdirethings:eclipsealloy_helmet"
-  },
-  "template": []
+  "addition": "justdirethings:upgrade_stupefy",
+  "base": "justdirethings:eclipsealloy_helmet"
 }

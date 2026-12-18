@@ -3,9 +3,7 @@
   "category": "misc",
   "group": "justdirethings",
   "ingredients": [
-    {
-      "item": "justdirethings:time_crystal_block"
-    }
+    "justdirethings:time_crystal_block"
   ],
   "result": {
     "count": 9,

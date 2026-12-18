@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "a": {
-      "item": "minecraft:ender_eye"
-    },
-    "b": {
-      "item": "justdirethings:upgrade_blank"
-    },
-    "e": {
-      "item": "minecraft:poisonous_potato"
-    },
-    "f": {
-      "item": "minecraft:fermented_spider_eye"
-    }
+    "a": "minecraft:ender_eye",
+    "b": "justdirethings:upgrade_blank",
+    "e": "minecraft:poisonous_potato",
+    "f": "minecraft:fermented_spider_eye"
   },
   "pattern": [
     "aea",
@@ -21,7 +13,6 @@
     "aea"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:upgrade_stupefy"
   }
 }

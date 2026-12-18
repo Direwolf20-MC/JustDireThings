@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "justdirethings:upgrade_blank"
-    },
-    "g": {
-      "item": "minecraft:glass_bottle"
-    },
-    "p": {
-      "item": "minecraft:nether_wart"
-    }
+    "b": "justdirethings:upgrade_blank",
+    "g": "minecraft:glass_bottle",
+    "p": "minecraft:nether_wart"
   },
   "pattern": [
     "p p",
@@ -18,7 +12,6 @@
     "p p"
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:upgrade_potionarrow"
   }
 }

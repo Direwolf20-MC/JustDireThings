@@ -3,15 +3,9 @@
   "category": "misc",
   "group": "justdirethings",
   "key": {
-    "b": {
-      "item": "justdirethings:blazegold_ingot"
-    },
-    "i": {
-      "item": "justdirethings:ferricore_ingot"
-    },
-    "t": {
-      "item": "justdirethings:time_crystal"
-    }
+    "b": "justdirethings:blazegold_ingot",
+    "i": "justdirethings:ferricore_ingot",
+    "t": "justdirethings:time_crystal"
   },
   "pattern": [
     " bt",
@@ -19,7 +13,6 @@
     "i  "
   ],
   "result": {
-    "count": 1,
     "id": "justdirethings:time_wand"
   }
 }
