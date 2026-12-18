@@ -2,6 +2,8 @@ package com.direwolf20.justdirethings.client.jei;
 
 import com.direwolf20.justdirethings.JustDireThings;
 import com.direwolf20.justdirethings.client.jei.ghostfilters.GhostFilterBasic;
+import com.direwolf20.justdirethings.client.screens.*;
+import com.direwolf20.justdirethings.client.screens.basescreens.BaseMachineScreen;
 import com.direwolf20.justdirethings.client.screens.basescreens.BaseScreen;
 import com.direwolf20.justdirethings.common.blocks.baseblocks.BaseMachineBlock;
 import com.direwolf20.justdirethings.datagen.recipes.AbilityRecipe;
@@ -12,12 +14,14 @@ import com.direwolf20.justdirethings.setup.JDTRegistration;
 import mezz.jei.api.IModPlugin;
 import mezz.jei.api.JeiPlugin;
 import mezz.jei.api.constants.RecipeTypes;
+import mezz.jei.api.gui.handlers.IGuiContainerHandler;
 import mezz.jei.api.helpers.IGuiHelper;
 import mezz.jei.api.helpers.IJeiHelpers;
 import mezz.jei.api.recipe.IRecipeManager;
 import mezz.jei.api.recipe.category.extensions.vanilla.smithing.IExtendableSmithingRecipeCategory;
 import mezz.jei.api.registration.*;
 import mezz.jei.api.runtime.IJeiRuntime;
+import net.minecraft.client.renderer.Rect2i;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
@@ -120,6 +124,34 @@ public class JEIIntegration implements IModPlugin {
     @Override
     public void registerGuiHandlers(IGuiHandlerRegistration registration) {
         registration.addGhostIngredientHandler(BaseScreen.class, new GhostFilterBasic());
+
+        registration.addGenericGuiContainerHandler(BaseMachineScreen.class,
+                new IGuiContainerHandler<BaseMachineScreen<?>>() {
+                    @Override
+                    public List<Rect2i> getGuiExtraAreas(BaseMachineScreen<?> screen) {
+
+                        if (screen instanceof BlockBreakerT2Screen
+                                || screen instanceof BlockPlacerT2Screen
+                                || screen instanceof ClickerT2Screen
+                                || screen instanceof SensorT2Screen
+                                || screen instanceof DropperT2Screen
+                                || screen instanceof BlockSwapperT2Screen
+                                || screen instanceof FluidCollectorT2Screen
+                                || screen instanceof FluidPlacerT2Screen
+                                || screen instanceof EnergyTransmitterScreen)
+                            return List.of(new Rect2i(
+                                screen.getLeftPos() - 30 , screen.getTopPos() - 26,
+                                 236 , 102));
+
+                        if (screen instanceof ParadoxMachineScreen)
+                            return List.of(new Rect2i(
+                                screen.getLeftPos() - 40,  screen.getTopPos() - 26, 
+                             256, 102));
+
+                        return List.of();
+                    }
+                });
+
     }
 
 }
